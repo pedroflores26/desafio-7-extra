@@ -28,7 +28,6 @@ Praticar conceitos de:
 
 ```bash
 /
-├── index.php
 ├── LocadoraVeiculo.php
 ├── PedidoRestaurante.php
 ├── SistemaLogin.php
